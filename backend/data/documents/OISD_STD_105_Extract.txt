@@ -1,0 +1,41 @@
+OISD-STD-105 — ROTARY EQUIPMENT INSPECTION & MAINTENANCE
+(Extract for OpsBrain AI Compliance Knowledge Base)
+Document Ref: OISD-STD-105 / Rev. III / Applicable Sections 4–8
+Scope: Centrifugal pumps, compressors, fans, and related rotary assets in petroleum & petrochemical installations.
+
+SECTION 4 — GENERAL REQUIREMENTS
+4.1 All rotary equipment shall be uniquely tagged and registered in the plant asset register.
+4.2 Maintenance history including failure modes, root causes, and corrective actions shall be retained for a minimum of 5 years.
+4.3 Critical pumps (fire water, quench, and process circulation serving safety systems) shall have documented spare seal and bearing kits available on site.
+
+SECTION 5 — INSPECTION INTERVALS
+5.1 Running inspection (visual, noise, leak, vibration trend): Daily for critical pumps; Weekly for non-critical.
+5.2 Detailed mechanical inspection: Every 12 months or 8000 operating hours, whichever is earlier.
+5.3 Mechanical seal condition assessment: At every planned shutdown and after any seal leakage event exceeding OEM drip criteria.
+5.4 Bearing oil analysis: Quarterly for critical pumps; semi-annually otherwise.
+5.5 Vibration spectrum analysis: Quarterly for pumps >75 kW or classified as critical.
+
+SECTION 6 — MECHANICAL SEAL & BEARING SAFETY
+6.1 Seal replacement shall follow OEM procedure and plant LOTO / permit-to-work system.
+6.2 After seal replacement, a hydrostatic or operational leak test shall be performed and recorded before declaring the equipment fit for service.
+6.3 Bearing housing temperature exceeding 90°C requires immediate shutdown and Root Cause Analysis (RCA).
+6.4 Contaminated lubricant (water >0.1% or particulate above ISO 4406 code 18/16/13) mandates oil change and inspection of seals/breathers.
+6.5 Misalignment after maintenance shall be corrected to OEM tolerances before restart.
+
+SECTION 7 — DOCUMENTATION & COMPLIANCE
+7.1 Work orders must record: Equipment_Tag, Failure_Mode, Action_Taken, parts replaced, technician name, and supervisor sign-off.
+7.2 Non-conformances against inspection intervals shall be flagged as compliance gaps and closed within 30 days.
+7.3 Regulatory cross-reference: Activities under this standard also support Factory Act Section 87 obligations for safe operation of pressure and rotary machinery.
+
+SECTION 8 — FAILURE INVESTIGATION
+8.1 Recurrent failures (same Failure_Mode on same Equipment_Tag within 90 days) require formal RCA with corrective and preventive actions (CAPA).
+8.2 Bearing Overheating, Seal Leakage, and Cavitation are designated high-priority failure modes requiring engineering review.
+8.3 Lessons learned shall be linked to the asset knowledge record for workforce continuity.
+
+COMPLIANCE CHECKLIST (FIELD USE)
+[ ] Asset tag verified and matched to work order
+[ ] Isolation / LOTO completed and verified
+[ ] OEM seal/bearing procedure followed
+[ ] Post-maintenance leak / vibration / temperature checks recorded
+[ ] Work order closed with Action_Taken and parts list
+[ ] Next inspection due date updated in CMMS

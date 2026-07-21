@@ -1,0 +1,11 @@
+.next
+node_modules
+.venv
+__pycache__
+*.pyc
+backend/vector_store/chroma
+backend/data/uploads
+.env
+backend/.env
+frontend/.env.local
+.DS_Store

@@ -1,0 +1,50 @@
+### Query Entities
+Equipment: PUMP-101A
+Work orders: (none)
+
+### Structured Work-Order Records (authoritative for downtime/operator/dates)
+{"WorkOrder_ID": "WO-2025-156", "Equipment_Tag": "PUMP-101A", "Date": "2025-05-11", "Failure_Mode": "Sensor Fault", "Action_Taken": "Replaced SENSOR-TEMP-101A RTD; calibrated", "Operator_Name": "S. Patel", "Component_Name": "Bearing RTD", "Zone": "Zone_A_CokeOven", "Downtime_Hours": "1.0", "Regulatory_Standard": "OISD-STD-105"}
+{"WorkOrder_ID": "WO-2025-099", "Equipment_Tag": "PUMP-101A", "Date": "2025-03-12", "Failure_Mode": "Bearing Overheating", "Action_Taken": "Replaced DE/NDE bearings; realigned coupling; seal O-rings replaced", "Operator_Name": "R. Mehta", "Component_Name": "Deep Groove Bearing", "Zone": "Zone_A_CokeOven", "Downtime_Hours": "6.5", "Regulatory_Standard": "OISD-STD-105"}
+
+### Focused Knowledge Graph Facts
+- (no focused graph matches)
+
+### Document Excerpts (supporting only)
+[1] File: PUMP_101A_OEM_Manual.txt | chunk: 3 | score: 0.99
+Range: −10°C to 120°C
+Process Fluid: Coke oven gas condensate / quench water slurry (max 8% solids)
+
+2. MECHANICAL SEAL MAINTENANCE GUIDELINES
+2.1 Seal Replacement Procedure (OISD-aligned)
+Step 1: Isolate PUMP-101A using suction and discharge block valves VALVE-V203 and VALVE-V204. Hang LOTO tags per plant isolation procedure.
+Step 2: Depressurize casing via drain VALVE-V205. Verify zero energy st
+[2] File: Incident_Report_2025_03.txt | chunk: 5 | score: 0.99
+res quarterly for critical pumps >75 kW)
+- Spare bearing kit was available; response time acceptable
+
+5. COMPLIANCE FLAGS
+NON-COMPLIANCE: Vibration spectrum analysis overdue vs OISD-STD-105 Section 5.5
+ACTION REQUIRED: Update PM schedule; close CAPA within 30 days per Section 7.2
+GOVERNED_BY: OISD-STD-105, Factory Act Section 87
+
+6. RECOMMENDED FOLLOW-UP
+- Formal RCA workshop with maintenance, rel
+[3] File: PUMP_101A_OEM_Manual.txt | chunk: 8 | score: 0.8339
+>10 drops/min   Continuous stream
+Motor Current              110–140 A       >155 A          >170 A
+
+5. RELATED COMPONENTS
+- VALVE-V203: Suction isolation gate valve
+- VALVE-V204: Discharge isolation gate valve
+- VALVE-V205: Casing drain valve
+- SENSOR-VIB-101A: Accelerometer on DE bearing housing
+- SENSOR-TEMP-101A: RTD on NDE bearing housing
+
+6. REGULATORY GOVERNANCE
+PUMP-101A is governed by OIS
+[4] File: Maintenance_Work_Orders.csv | chunk: 0 | score: 0.7455
+{'WorkOrder_ID': 'WO-2024-041', 'Equipment_Tag': 'PUMP-101A', 'Date': '2024-02-18', 'Failure_Mode': 'Seal Leakage', 'Action_Taken': 'Replaced mechanical seal Type 2100; leak test passed', 'Operator_Name': 'S. Patel', 'Component_Name': 'Mechanical Seal', 'Zone': 'Zone_A_CokeOven', 'Downtime_Hours': '4.5', 'Regulatory_Standard': 'OISD-STD-105'}
+{'WorkOrder_ID': 'WO-2024-088', 'Equipment_Tag': 'VALVE
+[5] File: Maintenance_Work_Orders.csv | chunk: 5 | score: 0.7254
+ours': '18.0', 'Regulatory_Standard': 'OISD-STD-105'}
+{'WorkOrder_ID': 'WO-2025-099', 'Equipment_Tag': 'PUMP-101A', 'Date': '2025-03-12', 'Failure_Mode': 'Bearing Overheating', 'Action_Taken': 'Replaced DE/NDE bearings; realigned coupling; seal O-rings replaced', 'Operator_Name': 'R. Mehta', 'Component_Name': 'Deep Groove Bearing', 'Zone': 'Zone_A_CokeOven', 'Downtime_Hours': '6.5', 'Regulatory_St

@@ -1,0 +1,16 @@
+WorkOrder_ID,Equipment_Tag,Date,Failure_Mode,Action_Taken,Operator_Name,Component_Name,Zone,Downtime_Hours,Regulatory_Standard
+WO-2024-041,PUMP-101A,2024-02-18,Seal Leakage,Replaced mechanical seal Type 2100; leak test passed,S. Patel,Mechanical Seal,Zone_A_CokeOven,4.5,OISD-STD-105
+WO-2024-088,VALVE-V203,2024-04-03,Stem Packing Leak,Repacked gland; stroked valve 3x,A. Khan,Gate Valve Stem,Zone_A_CokeOven,2.0,Factory Act Sec 87
+WO-2024-112,PUMP-101A,2024-05-22,Cavitation,Cleaned suction strainer; verified NPSH margin,R. Mehta,Suction Strainer,Zone_A_CokeOven,3.0,OISD-STD-105
+WO-2024-155,TURBINE-T01,2024-07-09,Bearing Overheating,Replaced journal bearings; oil flush completed,K. Sharma,Journal Bearing,Zone_B_PowerHouse,12.0,OISD-STD-105
+WO-2024-188,PUMP-101A,2024-09-14,Seal Leakage,Seal cartridge replaced; coupling realigned to 0.06mm,S. Patel,Mechanical Seal,Zone_A_CokeOven,5.5,OISD-STD-105
+WO-2024-210,VALVE-V204,2024-10-28,Actuator Failure,Replaced pneumatic actuator diaphragm,A. Khan,Pneumatic Actuator,Zone_A_CokeOven,3.5,Factory Act Sec 87
+WO-2024-267,PUMP-101B,2024-12-05,Vibration High,Balanced impeller; corrected soft foot,R. Mehta,Impeller,Zone_A_CokeOven,6.0,OISD-STD-105
+WO-2025-012,PUMP-101A,2025-01-16,Oil Contamination,Oil change ISO VG 68; cleaned breathers,S. Patel,Bearing Oil Bath,Zone_A_CokeOven,2.5,OISD-STD-105
+WO-2025-045,COMP-C02,2025-02-08,Seal Leakage,Dry gas seal replaced; purge verified,K. Sharma,Dry Gas Seal,Zone_B_PowerHouse,18.0,OISD-STD-105
+WO-2025-099,PUMP-101A,2025-03-12,Bearing Overheating,Replaced DE/NDE bearings; realigned coupling; seal O-rings replaced,R. Mehta,Deep Groove Bearing,Zone_A_CokeOven,6.5,OISD-STD-105
+WO-2025-110,VALVE-V205,2025-03-20,Seat Leakage,Lapped seat; hydrotest passed,A. Khan,Drain Valve Seat,Zone_A_CokeOven,1.5,Factory Act Sec 87
+WO-2025-134,TURBINE-T01,2025-04-02,Vibration High,Tightened foundation bolts; rechecked alignment,K. Sharma,Foundation Bolts,Zone_B_PowerHouse,4.0,OISD-STD-105
+WO-2025-156,PUMP-101A,2025-05-11,Sensor Fault,Replaced SENSOR-TEMP-101A RTD; calibrated,S. Patel,Bearing RTD,Zone_A_CokeOven,1.0,OISD-STD-105
+WO-2025-178,PUMP-101B,2025-06-03,Seal Leakage,Installed new mechanical seal; flush plan cleaned,R. Mehta,Mechanical Seal,Zone_A_CokeOven,4.0,OISD-STD-105
+WO-2025-201,HX-E40,2025-06-28,Fouling,Chemical cleaned tube side; restored duty,A. Khan,Heat Exchanger Tubes,Zone_C_Utilities,8.0,Factory Act Sec 87

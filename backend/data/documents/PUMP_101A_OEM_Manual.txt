@@ -1,0 +1,69 @@
+OPSBRAIN INDUSTRIAL ASSET — OEM TECHNICAL MANUAL
+Document ID: OEM-PUMP-101A-REV-4.2
+Equipment Tag: PUMP-101A
+Asset Class: Centrifugal Process Pump
+Manufacturer: FlowServe Industrial Systems
+Installation Zone: Zone_A_CokeOven — Coke Oven Battery A, Pump Gallery Bay 3
+Commissioned: 2018-06-14
+
+1. TECHNICAL SPECIFICATIONS
+Model: FS-CP-450X
+Type: Single-stage horizontal centrifugal pump
+Rated Capacity: 450 m³/h
+Rated Head: 65 m
+Operating Pressure (suction): 1.2–2.5 bar(g)
+Operating Pressure (discharge): 6.5–8.0 bar(g)
+Maximum Allowable Working Pressure (MAWP): 12 bar(g)
+Speed: 1480 RPM
+Driver: 90 kW induction motor, 415 V, 50 Hz
+Impeller Material: CF8M stainless steel
+Casing Material: ASTM A216 WCB
+Shaft Seal: Single mechanical seal, Type 2100, carbon/SiC faces, EPDM elastomer
+Bearing Arrangement: Deep-groove ball bearing (DE) + angular-contact pair (NDE)
+Lubrication: Oil bath, ISO VG 68 turbine oil
+Design Temperature Range: −10°C to 120°C
+Process Fluid: Coke oven gas condensate / quench water slurry (max 8% solids)
+
+2. MECHANICAL SEAL MAINTENANCE GUIDELINES
+2.1 Seal Replacement Procedure (OISD-aligned)
+Step 1: Isolate PUMP-101A using suction and discharge block valves VALVE-V203 and VALVE-V204. Hang LOTO tags per plant isolation procedure.
+Step 2: Depressurize casing via drain VALVE-V205. Verify zero energy state.
+Step 3: Drain seal flush plan piping. Disconnect flush lines carefully to avoid residual fluid exposure.
+Step 4: Remove coupling guard and decouple motor. Support shaft to prevent axial movement.
+Step 5: Unbolt seal gland. Withdraw seal cartridge axially without scoring the shaft sleeve.
+Step 6: Inspect shaft sleeve for grooves >0.05 mm depth. Replace sleeve if worn.
+Step 7: Install new Type 2100 mechanical seal. Ensure O-rings are lightly greased with approved silicone grease.
+Step 8: Torque gland bolts to 25 N·m in a star pattern. Reconnect flush plan.
+Step 9: Align coupling to ≤0.05 mm rim and face runout. Refit guard.
+Step 10: Perform hydrostatic leak test at 1.5× operating pressure for 30 minutes before return to service.
+
+2.2 Seal Failure Indicators
+- Visible leakage exceeding 10 drops/minute at gland
+- Rising seal flush outlet temperature (>15°C above inlet)
+- Unusual vibration at seal housing (correlate with overall pump vibration)
+- Black carbon dust deposits around gland (face wear)
+
+3. BEARING MAINTENANCE
+- Oil level: midpoint of sight glass when pump is idle
+- Oil change interval: every 4000 operating hours or annually
+- Bearing temperature alarm: 75°C; trip: 90°C
+- Vibration alert (ISO 10816): Zone B upper limit 4.5 mm/s RMS overall
+- Common failure mode: Bearing Overheating caused by low oil level, contaminated lubricant, or misalignment after seal work
+
+4. OPERATING LIMITS & ALARMS
+Parameter                  Normal          Alarm           Trip
+Discharge Pressure         6.5–8.0 bar     <5.5 / >9.0     <4.0 / >10.5
+Bearing Temperature        45–65°C         >75°C           >90°C
+Vibration (overall)        <3.0 mm/s       >4.5 mm/s       >7.1 mm/s
+Seal Leak Rate             <5 drops/min    >10 drops/min   Continuous stream
+Motor Current              110–140 A       >155 A          >170 A
+
+5. RELATED COMPONENTS
+- VALVE-V203: Suction isolation gate valve
+- VALVE-V204: Discharge isolation gate valve
+- VALVE-V205: Casing drain valve
+- SENSOR-VIB-101A: Accelerometer on DE bearing housing
+- SENSOR-TEMP-101A: RTD on NDE bearing housing
+
+6. REGULATORY GOVERNANCE
+PUMP-101A is governed by OISD-STD-105 (Rotary Equipment — Inspection & Maintenance) and Factory Act Section 87 provisions for pressure equipment safety. All seal and bearing interventions require documented permit-to-work and post-maintenance verification sign-off.
