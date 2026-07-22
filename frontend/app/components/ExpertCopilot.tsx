@@ -129,7 +129,9 @@ export default function ExpertCopilot() {
                       <ul className="space-y-1">
                         {msg.meta.entity_links.slice(0, 6).map((l, idx) => (
                           <li key={idx} className="font-mono text-[11px] text-steel-700">
-                            {l.from} <span className="text-signal-cyan">-[{l.relation}]-></span> {l.to}
+                            {l.from}{" "}
+                            <span className="text-signal-cyan">{`-[${l.relation}]->`}</span>{" "}
+                            {l.to}
                           </li>
                         ))}
                       </ul>
